@@ -238,6 +238,7 @@
     renderReviewBar();
     renderPins();
     syncFeedbackUI();
+    decorateFancies();
   }
 
   /* ----- splash ----- */
@@ -730,6 +731,67 @@
     });
     return w;
   }
+
+  /* ----- Fancification Pack (Lane 1 craft SVGs) : decorative only, aria-hidden + pointer-events none ----- */
+  var FANCY = "./assets/fancification/craft/";
+  function fancyImg(file, cls) {
+    return el("img", { class: cls, src: FANCY + file, alt: "", "aria-hidden": "true", draggable: "false", decoding: "async" });
+  }
+  function addCorners(host, tone) {
+    if (!host || host.querySelector(":scope > .fx-corners")) return;
+    var file = tone === "silver" ? "corner-bracket-silver.svg" : "corner-bracket-gold.svg";
+    var wrap = el("span", { class: "fx-corners fx-corners-" + tone, "aria-hidden": "true" });
+    ["tl", "tr", "bl", "br"].forEach(function (c) { wrap.appendChild(fancyImg(file, "fx-corner fx-" + c)); });
+    host.appendChild(wrap);
+  }
+  function divider() { return fancyImg("spark-divider.svg", "fx-divider"); }
+  function decorateFancies() {
+    var splash = document.querySelector("#app .splash");
+    if (splash) addCorners(splash, "gold");
+    Array.prototype.forEach.call(document.querySelectorAll("#app .panel"), function (pn) {
+      addCorners(pn, "gold");
+      if (!pn.querySelector(":scope > .fx-divider")) pn.appendChild(divider());
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("#app .rcard"), function (rc) {
+      addCorners(rc, "silver");
+      if (!rc.querySelector(":scope > .fx-divider")) rc.appendChild(divider());
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("#app .fin"), function (f) { addCorners(f, "silver"); });
+    var modal = document.querySelector("#submitModal .modal");
+    if (modal) addCorners(modal, "silver");
+  }
+  function decorateBallotStage(stage) {
+    if (!stage || stage.querySelector(":scope > .fx-perf")) return;
+    stage.insertBefore(el("span", { class: "fx-perf fx-perf-l", "aria-hidden": "true" }), stage.firstChild);
+    stage.insertBefore(el("span", { class: "fx-perf fx-perf-r", "aria-hidden": "true" }), stage.firstChild);
+    var receipt = stage.querySelector(":scope > .ticket.receipt");
+    if (receipt) {
+      receipt.classList.add("ballot-done");
+      var body = receipt.querySelector(".receipt-body");
+      var stamp = receipt.querySelector(".stamp");
+      if (body && stamp && !body.querySelector(".fx-seal")) {
+        var seal = fancyImg("ticket-seal-stamp.svg", "fx-seal");
+        body.insertBefore(seal, stamp);
+      }
+      if (body && !body.querySelector(".fx-divider")) {
+        var perf = body.querySelector(".perf");
+        var dv = divider();
+        if (perf) body.insertBefore(dv, perf); else body.appendChild(dv);
+      }
+      receipt.appendChild(fancyImg("ticket-seal-stamp.svg", "fx-seal-corner"));
+    } else {
+      var ticket = stage.querySelector(":scope > .ticket");
+      if (ticket) {
+        addCorners(ticket, "gold");
+        var head = ticket.querySelector(".ticket-head");
+        if (head && !ticket.querySelector(":scope > .fx-divider")) {
+          var d2 = divider(); d2.classList.add("fx-divider-ticket");
+          if (head.nextSibling) ticket.insertBefore(d2, head.nextSibling); else ticket.appendChild(d2);
+        }
+      }
+    }
+  }
+
   /* ----- "Need a class code?" pop-open (Rules + ballot ticket) ----- */
   function classCodeHelp(where) {
     var pid = "codeHelp-" + where;
@@ -766,7 +828,7 @@
     popover.textContent = "";
     var stage = el("div", { class: "ballot-stage" });
     popover.appendChild(stage);
-    if (state.ballotSubmitted) { stage.appendChild(renderReceipt()); return; }
+    if (state.ballotSubmitted) { stage.appendChild(renderReceipt()); decorateBallotStage(stage); return; }
 
     var ticket = el("div", { class: "ticket", id: "ballotTicket", role: "dialog", "aria-modal": "true", "aria-label": "Official Classroom Ballot", "data-fb-id": "ballot-ticket", "data-fb-label": "Classroom Ballot Ticket" });
     ticket.appendChild(el("button", { type: "button", class: "ticket-x", "aria-label": "Close ballot", text: "×", onclick: closePopover }));
@@ -820,6 +882,7 @@
     stub.appendChild(drop);
     ticket.appendChild(stub);
     stage.appendChild(ticket);
+    decorateBallotStage(stage);
     stage.appendChild(el("div", { class: "ballot-box", id: "ballotBox", "aria-hidden": "true" }, [el("div", { class: "box-slot" }), el("div", { class: "box-front", text: "★ BALLOT BOX ★" })]));
     setTimeout(function () { var i = document.getElementById("codeInput"); if (i && !isMobile() && !state.fbOn && state.ballot.length === 3) i.focus({ preventScroll: true }); }, 0);
   }
@@ -1324,7 +1387,7 @@
   var GATE_KEY = "bsxPreviewUnlocked";
   var gate = document.getElementById("previewGate");
   var booted = false;
-  function boot() { if (booted) return; booted = true; initialRoute(); }
+  function boot() { if (booted) return; booted = true; decorateFancies(); initialRoute(); }
   function unlockPreview() {
     SS.set(GATE_KEY, "1");
     document.body.classList.remove("gate-locked");

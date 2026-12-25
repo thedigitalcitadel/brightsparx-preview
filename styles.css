@@ -793,3 +793,139 @@ body.gate-locked #app,body.gate-locked #reviewBar,body.gate-locked #pinsLayer,bo
 .gate-input[aria-invalid="true"]{border-color:#E07A7A}
 .gate-err{color:#F2A6A6;font-size:14px;font-weight:600}
 .gate-btn{height:52px;margin-top:4px;font-size:17px;font-weight:800;border-radius:999px}
+
+/* ======================= Fancification Pack — Lane 1 (Craft SVGs) + Lane 2 (Canva) ======================= */
+.fx-corners{position:absolute;inset:0;pointer-events:none;z-index:2;border-radius:inherit}
+.fx-corner{position:absolute;display:block;pointer-events:none;user-select:none;-webkit-user-drag:none}
+.fx-corner.fx-tr{transform:scaleX(-1)}
+.fx-corner.fx-bl{transform:scaleY(-1)}
+.fx-corner.fx-br{transform:scale(-1,-1)}
+
+/* gold corners: splash frame */
+.splash > .fx-corners .fx-corner{width:clamp(64px,9vw,132px);height:clamp(64px,9vw,132px)}
+.splash > .fx-corners .fx-tl{left:14px;top:14px}
+.splash > .fx-corners .fx-tr{right:14px;top:14px}
+.splash > .fx-corners .fx-bl{left:14px;bottom:14px}
+.splash > .fx-corners .fx-br{right:14px;bottom:14px}
+/* gold corners: intro panels */
+.panel > .fx-corners .fx-corner{width:54px;height:54px;opacity:.92}
+.panel > .fx-corners .fx-tl{left:10px;top:10px}
+.panel > .fx-corners .fx-tr{right:10px;top:10px}
+.panel > .fx-corners .fx-bl{left:10px;bottom:10px}
+.panel > .fx-corners .fx-br{right:10px;bottom:10px}
+/* gold corners: ballot ticket (top-right kept clear of the close ×) */
+.ticket > .fx-corners{z-index:2;border-radius:22px}
+.ticket > .fx-corners .fx-corner{width:46px;height:46px}
+.ticket > .fx-corners .fx-tl{left:9px;top:9px}
+.ticket > .fx-corners .fx-tr{right:9px;top:58px}
+.ticket > .fx-corners .fx-bl{left:9px;bottom:9px}
+.ticket > .fx-corners .fx-br{right:9px;bottom:9px}
+
+/* silver corners: rules cards, finalists, submit modal (modal top-right kept clear of the close ×) */
+.rcard > .fx-corners .fx-corner{width:34px;height:34px;opacity:.7}
+.rcard > .fx-corners .fx-tl{left:8px;top:8px}
+.rcard > .fx-corners .fx-tr{right:8px;top:8px}
+.rcard > .fx-corners .fx-bl{left:8px;bottom:8px}
+.rcard > .fx-corners .fx-br{right:8px;bottom:8px}
+.fin{position:relative}
+.fin > .fx-corners .fx-corner{width:18px;height:18px;opacity:.6}
+.fin > .fx-corners .fx-tl{left:4px;top:4px}
+.fin > .fx-corners .fx-tr{right:4px;top:4px}
+.fin > .fx-corners .fx-bl{left:4px;bottom:4px}
+.fin > .fx-corners .fx-br{right:4px;bottom:4px}
+.modal > .fx-corners .fx-corner{width:30px;height:30px;opacity:.7}
+.modal > .fx-corners .fx-tl{left:7px;top:7px}
+.modal > .fx-corners .fx-tr{right:8px;top:56px}
+.modal > .fx-corners .fx-bl{left:7px;bottom:7px}
+.modal > .fx-corners .fx-br{right:7px;bottom:7px}
+
+/* spark divider */
+.fx-divider{display:block;width:min(320px,80%);height:auto;margin:6px auto 0;pointer-events:none;user-select:none;opacity:.9}
+.panel > .fx-divider{margin-top:auto;padding-top:18px;width:min(260px,78%)}
+.rcard > .fx-divider{width:min(300px,84%);margin-top:2px}
+.fx-divider-ticket{width:min(300px,72%);margin:10px auto 0;position:relative;z-index:1}
+.receipt-body > .fx-divider{width:min(280px,76%);margin:0 auto}
+
+/* ticket perforation edges along the ballot stage */
+.ballot-stage{padding:0 14px}
+.ballot-stage > .fx-perf{position:absolute;top:10px;bottom:10px;width:14px;pointer-events:none;z-index:3;
+  background:url(./assets/fancification/craft/ticket-perforation-edge.svg) left top / 100% auto repeat-y;opacity:.95}
+.ballot-stage > img.fx-perf{object-fit:none;object-position:0 0;height:auto}
+.ballot-stage > .fx-perf-l{left:0}
+.ballot-stage > .fx-perf-r{right:0;transform:scaleX(-1)}
+
+/* foil seal on the ballot-cast confirmation + subtle corner stamp */
+.fx-seal{display:block;width:132px;height:132px;margin:-4px 0 -6px;pointer-events:none;user-select:none;position:relative;z-index:1;
+  filter:drop-shadow(0 6px 10px rgba(74,47,120,.28));animation:sealIn .55s cubic-bezier(.2,1.3,.4,1) .12s both}
+@keyframes sealIn{0%{opacity:0;transform:scale(1.6) rotate(-18deg)}65%{opacity:1;transform:scale(.94) rotate(3deg)}100%{opacity:1;transform:scale(1) rotate(0)}}
+.ballot-done .stamp{display:none}
+.fx-seal-corner{position:absolute;right:18px;bottom:84px;width:58px;height:58px;opacity:.32;transform:rotate(-12deg);pointer-events:none;z-index:1}
+
+/* medals on points chips + rank badges */
+.pt::before,.slot-rank::before,.receipt-list li:nth-child(-n+3) .rl-rank::before{content:"";display:block;flex:none;background-repeat:no-repeat;background-position:center;background-size:contain;pointer-events:none}
+.pt::before{width:38px;height:38px}
+.pt.p1::before,.pt:not(.p2):not(.p3)::before{background-image:url(./assets/fancification/craft/medal-1st-gold.svg)}
+.pt.p2::before{background-image:url(./assets/fancification/craft/medal-2nd-silver.svg)}
+.pt.p3::before{background-image:url(./assets/fancification/craft/medal-3rd-bronze.svg)}
+.slot-rank{position:relative}
+.slot-rank::before{position:absolute;inset:3px;background-image:url(./assets/fancification/craft/medal-1st-gold.svg)}
+.slot:nth-child(2) .slot-rank::before{background-image:url(./assets/fancification/craft/medal-2nd-silver.svg)}
+.slot:nth-child(3) .slot-rank::before{background-image:url(./assets/fancification/craft/medal-3rd-bronze.svg)}
+.slot-rank b,.slot-rank small{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rl-rank{position:relative;min-width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center}
+.rl-rank::before{position:absolute;inset:0;background-image:url(./assets/fancification/craft/medal-1st-gold.svg)}
+.receipt-list li:nth-child(2) .rl-rank::before{background-image:url(./assets/fancification/craft/medal-2nd-silver.svg)}
+.receipt-list li:nth-child(3) .rl-rank::before{background-image:url(./assets/fancification/craft/medal-3rd-bronze.svg)}
+.receipt-list li .rl-rank{font-size:0}
+
+/* Lane 2: splash + intro stage backdrop */
+.splash{background:#08142B url(./assets/fancification/canva/bg-splash-stage.webp) center / cover no-repeat}
+.intro{background:#08142B url(./assets/fancification/canva/bg-splash-stage.webp) center / cover no-repeat}
+/* Lane 2: navy vellum filigree inside panels, rules cards, modal */
+.panel::before,.rcard::before,.modal::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:0;
+  background:url(./assets/fancification/canva/tex-navy-vellum.png) 0 0 / 256px 256px repeat;opacity:1}
+.panel > *:not(.fx-corners),.rcard > *:not(.fx-corners),.modal > *:not(.fx-corners){position:relative;z-index:1}
+.modal > .modal-x{position:absolute;z-index:3}
+/* Lane 2: guilloche watermark behind the ballot stage */
+.ballot-stage::before{content:"";position:absolute;inset:0;pointer-events:none;z-index:0;border-radius:22px;
+  background:url(./assets/fancification/canva/tex-ticket-guilloche.png) center / cover no-repeat;opacity:.9}
+.ballot-stage > .ticket,.ballot-stage > .ballot-box{position:relative;z-index:1}
+/* Lane 2: brushed-gold foil sheen on prize + ballot-cast confirmation */
+.prize{position:relative;overflow:hidden}
+.prize::after,.ballot-done::after{content:"";position:absolute;inset:0;pointer-events:none;border-radius:inherit;
+  background:url(./assets/fancification/canva/banner-prize-foil.png) center / cover no-repeat;mix-blend-mode:soft-light;opacity:.55}
+.prize > *{position:relative;z-index:1}
+.ballot-done::after{border-radius:18px;z-index:0}
+
+@media (max-width:767px){
+  .splash > .fx-corners .fx-corner{width:58px;height:58px}
+  .splash > .fx-corners .fx-tl,.splash > .fx-corners .fx-bl{left:8px}
+  .splash > .fx-corners .fx-tr,.splash > .fx-corners .fx-br{right:8px}
+  .splash > .fx-corners .fx-tl,.splash > .fx-corners .fx-tr{top:8px}
+  .splash > .fx-corners .fx-bl,.splash > .fx-corners .fx-br{bottom:8px}
+  .panel > .fx-corners .fx-corner{width:38px;height:38px}
+  .panel > .fx-corners .fx-tl,.panel > .fx-corners .fx-bl{left:8px}
+  .panel > .fx-corners .fx-tr,.panel > .fx-corners .fx-br{right:8px}
+  .rcard > .fx-corners .fx-corner{width:26px;height:26px}
+  .ticket > .fx-corners .fx-corner{width:34px;height:34px}
+  .ballot-stage{padding:0 10px}
+  .ballot-stage > .fx-perf{width:10px}
+  .fx-seal{width:112px;height:112px}
+  .fx-seal-corner{width:46px;height:46px;right:14px;bottom:80px}
+  .pt::before{width:32px;height:32px}
+}
+@media (max-width:359px){
+  .splash > .fx-corners .fx-corner{width:48px;height:48px}
+}
+@media (prefers-reduced-motion: reduce){
+  .fx-seal{animation:none}
+}
+
+/* Lane 1 polish: medals read cleanly on the rank badges; corner stamp clear of buttons */
+.slot-rank,.slot:nth-child(2) .slot-rank,.slot:nth-child(3) .slot-rank{background:none;border-color:transparent;box-shadow:none}
+.slot-rank::before{inset:-2px}
+.fx-seal-corner{right:auto;left:16px;bottom:auto;top:14px;width:46px;height:46px;opacity:.55}
+@media (max-width:767px){.fx-seal-corner{left:12px;top:12px;width:38px;height:38px;right:auto;bottom:auto}}
+.fx-seal-corner{left:auto;right:54px;top:8px;width:42px;height:42px;opacity:.6}
+@media (max-width:767px){.fx-seal-corner{left:auto;right:46px;top:8px;width:36px;height:36px}}
+@media (max-width:767px){.ballot-done .ticket-kicker{font-size:11.5px;letter-spacing:1.4px;padding:0 58px}.fx-seal-corner{right:44px;top:10px;width:30px;height:30px}}
