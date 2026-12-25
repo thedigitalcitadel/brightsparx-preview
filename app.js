@@ -560,9 +560,47 @@
       var bar = document.getElementById("ballotBar");
       [pill, bar].forEach(function (n) { if (n) { n.classList.remove("fx-gold", "fx-silver", "fx-bronze"); n.classList.add(f.cls); if (!reduce) restartAnim(n, "fx-pulse"); } });
     } catch (e) { /* fanfare is decorative; never block picking */ }
-    chime(rank);
+    playPickSfx(rank);
     announce(f.tag.replace("★ ", "") + " " + f.pts);
   }
+
+  /* ----- Artlist Music snips for picks + ballot drop (Audio elements, no fetch, file:// safe) ----- */
+  var SFX_SRC = {
+    "pick-1": "assets/sfx/pick-1.mp3",
+    "pick-2": "assets/sfx/pick-2.mp3",
+    "pick-3": "assets/sfx/pick-3.mp3",
+    "ballot-drop": "assets/sfx/ballot-drop.mp3"
+  };
+  var sfxBank = {};
+  function preloadSfx() {
+    Object.keys(SFX_SRC).forEach(function (name) {
+      try {
+        var a = new Audio(SFX_SRC[name]);
+        a.preload = "auto";
+        a.addEventListener("error", function () { a._bsxFailed = true; });
+        sfxBank[name] = a;
+        try { a.load(); } catch (e) { /* preload is best-effort */ }
+      } catch (e) { /* Audio unavailable: synth fallback later */ }
+    });
+  }
+  preloadSfx();
+  function playSfx(name, fallbackRank) {
+    var fallback = function () { chime(fallbackRank); };
+    try {
+      var base = sfxBank[name];
+      if (!base || base._bsxFailed || typeof Audio === "undefined") { fallback(); return; }
+      var node = base.cloneNode(true);
+      node.volume = 0.92;
+      var pr = node.play();
+      if (pr && typeof pr.then === "function") {
+        pr.then(function () {}, function () { fallback(); });
+      }
+    } catch (e) { fallback(); }
+  }
+  function playPickSfx(rank) {
+    playSfx(rank === 0 ? "pick-1" : rank === 1 ? "pick-2" : "pick-3", rank);
+  }
+
   var audioCtx = null;
   function chime(rank) {
     try {
@@ -936,6 +974,7 @@
     LS.set("bsxUsedCodes", state.usedCodes);
     state.ballotSubmitted = true; state.ballotSchool = own ? own.school : null; saveBallot();
     refreshPicks();
+    playSfx("ballot-drop", 2);
     showVoteMsg("Ballot cast! ✓");
     var ticket = document.getElementById("ballotTicket");
     var box = document.getElementById("ballotBox");
