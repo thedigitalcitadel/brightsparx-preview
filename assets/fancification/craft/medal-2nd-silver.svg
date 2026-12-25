@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" width="96" height="96" role="img" aria-label="Rank 2 medal">
+  <title>Rank 2 medal</title>
+  <defs>
+    <linearGradient id="m2-metal" x1="0.15" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#F2F5FA"/>
+      <stop offset="0.3" stop-color="#D8E0EC"/>
+      <stop offset="0.55" stop-color="#9AA8BF"/>
+      <stop offset="0.75" stop-color="#F2F5FA"/>
+      <stop offset="1" stop-color="#D8E0EC"/>
+    </linearGradient>
+    <linearGradient id="m2-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D8E0EC"/>
+      <stop offset="0.5" stop-color="#7C8AA3"/>
+      <stop offset="1" stop-color="#9AA8BF"/>
+    </linearGradient>
+    <radialGradient id="m2-face" cx="0.38" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#F2F5FA"/>
+      <stop offset="0.6" stop-color="#D8E0EC"/>
+      <stop offset="1" stop-color="#9AA8BF"/>
+    </radialGradient>
+    <linearGradient id="m2-ribbon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6C4AB6"/>
+      <stop offset="1" stop-color="#4A2F78"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#m2-ribbon)" stroke="#2A174D" stroke-width="0.6" stroke-linejoin="round">
+    <path d="M30 52L22 90L32.5 84L38 92L44 58Z"/>
+    <path d="M66 52L74 90L63.5 84L58 92L52 58Z"/>
+  </g>
+  <g stroke="#E8B949" stroke-width="0.8" opacity="0.8" fill="none"><path d="M27.5 60L23.6 84"/><path d="M68.5 60L72.4 84"/></g>
+  <path d="M62.16 7.82L82.18 27.84L82.18 56.16L62.16 76.18L33.84 76.18L13.82 56.16L13.82 27.84L33.84 7.82Z" fill="#050D1E" opacity="0.35" transform="translate(0 1.8)"/>
+  <path d="M62.16 7.82L82.18 27.84L82.18 56.16L62.16 76.18L33.84 76.18L13.82 56.16L13.82 27.84L33.84 7.82Z" fill="url(#m2-rim)"/>
+  <path d="M60.44 11.97L78.03 29.56L78.03 54.44L60.44 72.03L35.56 72.03L17.97 54.44L17.97 29.56L35.56 11.97Z" fill="url(#m2-metal)"/>
+  <g><path d="M48 42L60.44 11.97L78.03 29.56Z" fill="#F2F5FA" opacity="0.55"/><path d="M48 42L78.03 29.56L78.03 54.44Z" fill="#D8E0EC" opacity="0.55"/><path d="M48 42L78.03 54.44L60.44 72.03Z" fill="#9AA8BF" opacity="0.55"/><path d="M48 42L60.44 72.03L35.56 72.03Z" fill="#D8E0EC" opacity="0.55"/><path d="M48 42L35.56 72.03L17.97 54.44Z" fill="#F2F5FA" opacity="0.55"/><path d="M48 42L17.97 54.44L17.97 29.56Z" fill="#D8E0EC" opacity="0.55"/><path d="M48 42L17.97 29.56L35.56 11.97Z" fill="#9AA8BF" opacity="0.55"/><path d="M48 42L35.56 11.97L60.44 11.97Z" fill="#D8E0EC" opacity="0.55"/></g>
+  <path d="M58.52 16.59L73.41 31.48L73.41 52.52L58.52 67.41L37.48 67.41L22.59 52.52L22.59 31.48L37.48 16.59Z" fill="#7C8AA3" opacity="0.85"/>
+  <path d="M57.87 18.16L71.84 32.13L71.84 51.87L57.87 65.84L38.13 65.84L24.16 51.87L24.16 32.13L38.13 18.16Z" fill="url(#m2-face)"/>
+  <path d="M57.87 18.16L71.84 32.13L71.84 51.87L57.87 65.84L38.13 65.84L24.16 51.87L24.16 32.13L38.13 18.16Z" fill="none" stroke="#F2F5FA" stroke-width="0.7" opacity="0.8"/>
+  <g fill="#7C8AA3" opacity="0.7" transform="translate(0 1.1)">
+      <use href="#m2-g50" transform="translate(38.75 52.50) scale(0.03000)"/>
+  </g>
+  <g fill="#1E2A44">
+      <use href="#m2-g50" transform="translate(38.75 52.50) scale(0.03000)"/>
+  </g>
+  <g transform="translate(27 22)"><path d="M0.00 -6.50Q1.43 -1.43 6.50 0.00Q1.43 1.43 0.00 6.50Q-1.43 1.43 -6.50 0.00Q-1.43 -1.43 0.00 -6.50Z" fill="#FFFDF6" opacity="0.9"/></g>
+  <defs>
+    <path id="m2-g50" d="M95 -487 47 -641Q73 -664 111 -680Q148 -696 192 -705Q235 -714 277 -714Q352 -714 411 -690Q470 -665 503 -620Q536 -576 536 -512Q536 -463 515 -416Q494 -370 460 -329Q425 -287 385 -250Q345 -213 306 -183Q267 -153 237 -129H443Q473 -129 496 -139Q518 -149 537 -171Q555 -192 572 -226H582L523 0H45V-10Q85 -55 130 -105Q176 -156 219 -209Q262 -262 298 -316Q334 -370 355 -422Q376 -474 376 -523Q376 -594 340 -635Q304 -676 242 -672Q176 -668 140 -622Q105 -575 105 -487Z"/>
+  </defs>
+</svg>

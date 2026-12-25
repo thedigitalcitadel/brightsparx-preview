@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Official Class Ballot Invitational seal">
+  <title>Official Class Ballot Invitational seal</title>
+  <defs>
+    <linearGradient id="tss-foil" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#F6D98A"/>
+      <stop offset="0.18" stop-color="#E8B949"/>
+      <stop offset="0.38" stop-color="#B8862E"/>
+      <stop offset="0.52" stop-color="#F6D98A"/>
+      <stop offset="0.7" stop-color="#E8B949"/>
+      <stop offset="0.86" stop-color="#B8862E"/>
+      <stop offset="1" stop-color="#E8B949"/>
+    </linearGradient>
+    <linearGradient id="tss-foil2" x1="0.9" y1="0" x2="0.1" y2="1">
+      <stop offset="0" stop-color="#B8862E"/>
+      <stop offset="0.3" stop-color="#F6D98A"/>
+      <stop offset="0.55" stop-color="#E8B949"/>
+      <stop offset="0.8" stop-color="#F6D98A"/>
+      <stop offset="1" stop-color="#B8862E"/>
+    </linearGradient>
+    <radialGradient id="tss-purple" cx="0.42" cy="0.36" r="0.75">
+      <stop offset="0" stop-color="#8E6BC4"/>
+      <stop offset="0.55" stop-color="#6C4AB6"/>
+      <stop offset="1" stop-color="#4A2F78"/>
+    </radialGradient>
+    <radialGradient id="tss-medallion" cx="0.4" cy="0.34" r="0.8">
+      <stop offset="0" stop-color="#8E6BC4"/>
+      <stop offset="0.5" stop-color="#6C4AB6"/>
+      <stop offset="1" stop-color="#2A174D"/>
+    </radialGradient>
+    <linearGradient id="tss-letter" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF3CC"/>
+      <stop offset="0.45" stop-color="#F6D98A"/>
+      <stop offset="1" stop-color="#E8B949"/>
+    </linearGradient>
+    <path id="tss-spark" d="M0.00 -30.00Q6.00 -6.00 30.00 0.00Q6.00 6.00 0.00 30.00Q-6.00 6.00 -30.00 0.00Q-6.00 -6.00 0.00 -30.00Z"/>
+  </defs>
+  <path d="M120.00 9.50A6.83 6.83 0 0 1 135.73 10.62A6.83 6.83 0 0 1 151.13 13.98A6.83 6.83 0 0 1 165.90 19.49A6.83 6.83 0 0 1 179.74 27.04A6.83 6.83 0 0 1 192.36 36.49A6.83 6.83 0 0 1 203.51 47.64A6.83 6.83 0 0 1 212.96 60.26A6.83 6.83 0 0 1 220.51 74.10A6.83 6.83 0 0 1 226.02 88.87A6.83 6.83 0 0 1 229.38 104.27A6.83 6.83 0 0 1 230.50 120.00A6.83 6.83 0 0 1 229.38 135.73A6.83 6.83 0 0 1 226.02 151.13A6.83 6.83 0 0 1 220.51 165.90A6.83 6.83 0 0 1 212.96 179.74A6.83 6.83 0 0 1 203.51 192.36A6.83 6.83 0 0 1 192.36 203.51A6.83 6.83 0 0 1 179.74 212.96A6.83 6.83 0 0 1 165.90 220.51A6.83 6.83 0 0 1 151.13 226.02A6.83 6.83 0 0 1 135.73 229.38A6.83 6.83 0 0 1 120.00 230.50A6.83 6.83 0 0 1 104.27 229.38A6.83 6.83 0 0 1 88.87 226.02A6.83 6.83 0 0 1 74.10 220.51A6.83 6.83 0 0 1 60.26 212.96A6.83 6.83 0 0 1 47.64 203.51A6.83 6.83 0 0 1 36.49 192.36A6.83 6.83 0 0 1 27.04 179.74A6.83 6.83 0 0 1 19.49 165.90A6.83 6.83 0 0 1 13.98 151.13A6.83 6.83 0 0 1 10.62 135.73A6.83 6.83 0 0 1 9.50 120.00A6.83 6.83 0 0 1 10.62 104.27A6.83 6.83 0 0 1 13.98 88.87A6.83 6.83 0 0 1 19.49 74.10A6.83 6.83 0 0 1 27.04 60.26A6.83 6.83 0 0 1 36.49 47.64A6.83 6.83 0 0 1 47.64 36.49A6.83 6.83 0 0 1 60.26 27.04A6.83 6.83 0 0 1 74.10 19.49A6.83 6.83 0 0 1 88.87 13.98A6.83 6.83 0 0 1 104.27 10.62A6.83 6.83 0 0 1 120.00 9.50Z" fill="#050D1E" opacity="0.35" transform="translate(0 2.5)"/>
+  <path d="M120.00 9.50A6.83 6.83 0 0 1 135.73 10.62A6.83 6.83 0 0 1 151.13 13.98A6.83 6.83 0 0 1 165.90 19.49A6.83 6.83 0 0 1 179.74 27.04A6.83 6.83 0 0 1 192.36 36.49A6.83 6.83 0 0 1 203.51 47.64A6.83 6.83 0 0 1 212.96 60.26A6.83 6.83 0 0 1 220.51 74.10A6.83 6.83 0 0 1 226.02 88.87A6.83 6.83 0 0 1 229.38 104.27A6.83 6.83 0 0 1 230.50 120.00A6.83 6.83 0 0 1 229.38 135.73A6.83 6.83 0 0 1 226.02 151.13A6.83 6.83 0 0 1 220.51 165.90A6.83 6.83 0 0 1 212.96 179.74A6.83 6.83 0 0 1 203.51 192.36A6.83 6.83 0 0 1 192.36 203.51A6.83 6.83 0 0 1 179.74 212.96A6.83 6.83 0 0 1 165.90 220.51A6.83 6.83 0 0 1 151.13 226.02A6.83 6.83 0 0 1 135.73 229.38A6.83 6.83 0 0 1 120.00 230.50A6.83 6.83 0 0 1 104.27 229.38A6.83 6.83 0 0 1 88.87 226.02A6.83 6.83 0 0 1 74.10 220.51A6.83 6.83 0 0 1 60.26 212.96A6.83 6.83 0 0 1 47.64 203.51A6.83 6.83 0 0 1 36.49 192.36A6.83 6.83 0 0 1 27.04 179.74A6.83 6.83 0 0 1 19.49 165.90A6.83 6.83 0 0 1 13.98 151.13A6.83 6.83 0 0 1 10.62 135.73A6.83 6.83 0 0 1 9.50 120.00A6.83 6.83 0 0 1 10.62 104.27A6.83 6.83 0 0 1 13.98 88.87A6.83 6.83 0 0 1 19.49 74.10A6.83 6.83 0 0 1 27.04 60.26A6.83 6.83 0 0 1 36.49 47.64A6.83 6.83 0 0 1 47.64 36.49A6.83 6.83 0 0 1 60.26 27.04A6.83 6.83 0 0 1 74.10 19.49A6.83 6.83 0 0 1 88.87 13.98A6.83 6.83 0 0 1 104.27 10.62A6.83 6.83 0 0 1 120.00 9.50Z" fill="url(#tss-foil)"/>
+  <circle cx="120" cy="120" r="108.5" fill="none" stroke="#8A6420" stroke-width="1.2" opacity="0.8"/>
+  <circle cx="120" cy="120" r="106.5" fill="url(#tss-foil2)"/>
+  <circle cx="120" cy="120" r="101" fill="url(#tss-purple)"/>
+  <circle cx="120" cy="120" r="99.2" fill="none" stroke="#E8B949" stroke-width="0.8" opacity="0.7"/>
+  <circle cx="120" cy="120" r="75.5" fill="none" stroke="#E8B949" stroke-width="0.8" opacity="0.7"/>
+  <circle cx="120" cy="120" r="73.5" fill="url(#tss-foil)"/>
+  <circle cx="120" cy="120" r="69" fill="#8A6420" opacity="0.7"/>
+  <circle cx="120" cy="120" r="67.5" fill="url(#tss-foil2)"/>
+  <circle cx="120" cy="120" r="63" fill="url(#tss-medallion)"/>
+  <circle cx="120" cy="120" r="63" fill="none" stroke="#C9B3EE" stroke-width="0.6" opacity="0.45"/>
+  <circle cx="120" cy="120" r="56" fill="none" stroke="#E8B949" stroke-width="0.7" opacity="0.55" stroke-dasharray="1.2 3"/>
+  <g fill="#2A174D" opacity="0.85" transform="translate(0 1.1)">
+      <use href="#tss-g79" transform="translate(41.32 104.48) rotate(-78.84) scale(0.01520) translate(-439.5 0)"/>
+      <use href="#tss-g70" transform="translate(44.89 91.88) rotate(-69.48) scale(0.01520) translate(-298.0 0)"/>
+      <use href="#tss-g70" transform="translate(49.42 81.91) rotate(-61.65) scale(0.01520) translate(-298.0 0)"/>
+      <use href="#tss-g73" transform="translate(54.34 73.94) rotate(-54.95) scale(0.01520) translate(-193.5 0)"/>
+      <use href="#tss-g67" transform="translate(61.10 65.57) rotate(-47.26) scale(0.01520) translate(-390.0 0)"/>
+      <use href="#tss-g73" transform="translate(68.92 58.17) rotate(-39.56) scale(0.01520) translate(-193.5 0)"/>
+      <use href="#tss-g65" transform="translate(77.25 52.15) rotate(-32.21) scale(0.01520) translate(-358.5 0)"/>
+      <use href="#tss-g76" transform="translate(87.88 46.51) rotate(-23.61) scale(0.01520) translate(-308.5 0)"/>
+      <use href="#tss-g32" transform="translate(95.82 43.53) rotate(-17.55) scale(0.01520) translate(-125.0 0)"/>
+      <use href="#tss-g67" transform="translate(105.25 41.17) rotate(-10.60) scale(0.01520) translate(-390.0 0)"/>
+      <use href="#tss-g76" transform="translate(117.68 39.83) rotate(-1.66) scale(0.01520) translate(-308.5 0)"/>
+      <use href="#tss-g65" transform="translate(129.70 40.39) rotate(6.94) scale(0.01520) translate(-358.5 0)"/>
+      <use href="#tss-g83" transform="translate(141.21 42.65) rotate(15.33) scale(0.01520) translate(-289.0 0)"/>
+      <use href="#tss-g83" transform="translate(151.29 46.16) rotate(22.97) scale(0.01520) translate(-289.0 0)"/>
+      <use href="#tss-g32" transform="translate(158.66 49.73) rotate(28.82) scale(0.01520) translate(-125.0 0)"/>
+      <use href="#tss-g66" transform="translate(166.22 54.46) rotate(35.19) scale(0.01520) translate(-337.0 0)"/>
+      <use href="#tss-g65" transform="translate(175.82 62.41) rotate(44.10) scale(0.01520) translate(-358.5 0)"/>
+      <use href="#tss-g76" transform="translate(183.80 71.40) rotate(52.70) scale(0.01520) translate(-308.5 0)"/>
+      <use href="#tss-g76" transform="translate(189.98 80.83) rotate(60.76) scale(0.01520) translate(-308.5 0)"/>
+      <use href="#tss-g79" transform="translate(195.48 92.89) rotate(70.24) scale(0.01520) translate(-439.5 0)"/>
+      <use href="#tss-g84" transform="translate(198.98 106.06) rotate(79.99) scale(0.01520) translate(-333.5 0)"/>
+      <use href="#tss-g73" transform="translate(187.69 184.64) rotate(-46.32) scale(0.01520) translate(-193.5 0)"/>
+      <use href="#tss-g78" transform="translate(178.16 193.34) rotate(-38.41) scale(0.01520) translate(-432.5 0)"/>
+      <use href="#tss-g86" transform="translate(165.27 201.93) rotate(-28.92) scale(0.01520) translate(-364.0 0)"/>
+      <use href="#tss-g73" transform="translate(154.54 206.99) rotate(-21.65) scale(0.01520) translate(-193.5 0)"/>
+      <use href="#tss-g84" transform="translate(143.70 210.55) rotate(-14.67) scale(0.01520) translate(-333.5 0)"/>
+      <use href="#tss-g65" transform="translate(130.03 213.06) rotate(-6.15) scale(0.01520) translate(-358.5 0)"/>
+      <use href="#tss-g84" transform="translate(116.13 213.52) rotate(2.37) scale(0.01520) translate(-333.5 0)"/>
+      <use href="#tss-g73" transform="translate(104.78 212.35) rotate(9.36) scale(0.01520) translate(-193.5 0)"/>
+      <use href="#tss-g79" transform="translate(92.12 209.35) rotate(17.33) scale(0.01520) translate(-439.5 0)"/>
+      <use href="#tss-g78" transform="translate(76.75 203.01) rotate(27.52) scale(0.01520) translate(-432.5 0)"/>
+      <use href="#tss-g65" transform="translate(63.72 194.79) rotate(36.96) scale(0.01520) translate(-358.5 0)"/>
+      <use href="#tss-g76" transform="translate(53.53 185.90) rotate(45.25) scale(0.01520) translate(-308.5 0)"/>
+  </g>
+  <g fill="url(#tss-letter)">
+      <use href="#tss-g79" transform="translate(41.32 104.48) rotate(-78.84) scale(0.01520) translate(-439.5 0)"/>
+      <use href="#tss-g70" transform="translate(44.89 91.88) rotate(-69.48) scale(0.01520) translate(-298.0 0)"/>
+      <use href="#tss-g70" transform="translate(49.42 81.91) rotate(-61.65) scale(0.01520) translate(-298.0 0)"/>
+      <use href="#tss-g73" transform="translate(54.34 73.94) rotate(-54.95) scale(0.01520) translate(-193.5 0)"/>
+      <use href="#tss-g67" transform="translate(61.10 65.57) rotate(-47.26) scale(0.01520) translate(-390.0 0)"/>
+      <use href="#tss-g73" transform="translate(68.92 58.17) rotate(-39.56) scale(0.01520) translate(-193.5 0)"/>
+      <use href="#tss-g65" transform="translate(77.25 52.15) rotate(-32.21) scale(0.01520) translate(-358.5 0)"/>
+      <use href="#tss-g76" transform="translate(87.88 46.51) rotate(-23.61) scale(0.01520) translate(-308.5 0)"/>
+      <use href="#tss-g32" transform="translate(95.82 43.53) rotate(-17.55) scale(0.01520) translate(-125.0 0)"/>
+      <use href="#tss-g67" transform="translate(105.25 41.17) rotate(-10.60) scale(0.01520) translate(-390.0 0)"/>
+      <use href="#tss-g76" transform="translate(117.68 39.83) rotate(-1.66) scale(0.01520) translate(-308.5 0)"/>
+      <use href="#tss-g65" transform="translate(129.70 40.39) rotate(6.94) scale(0.01520) translate(-358.5 0)"/>
+      <use href="#tss-g83" transform="translate(141.21 42.65) rotate(15.33) scale(0.01520) translate(-289.0 0)"/>
+      <use href="#tss-g83" transform="translate(151.29 46.16) rotate(22.97) scale(0.01520) translate(-289.0 0)"/>
+      <use href="#tss-g32" transform="translate(158.66 49.73) rotate(28.82) scale(0.01520) translate(-125.0 0)"/>
+      <use href="#tss-g66" transform="translate(166.22 54.46) rotate(35.19) scale(0.01520) translate(-337.0 0)"/>
+      <use href="#tss-g65" transform="translate(175.82 62.41) rotate(44.10) scale(0.01520) translate(-358.5 0)"/>
+      <use href="#tss-g76" transform="translate(183.80 71.40) rotate(52.70) scale(0.01520) translate(-308.5 0)"/>
+      <use href="#tss-g76" transform="translate(189.98 80.83) rotate(60.76) scale(0.01520) translate(-308.5 0)"/>
+      <use href="#tss-g79" transform="translate(195.48 92.89) rotate(70.24) scale(0.01520) translate(-439.5 0)"/>
+      <use href="#tss-g84" transform="translate(198.98 106.06) rotate(79.99) scale(0.01520) translate(-333.5 0)"/>
+      <use href="#tss-g73" transform="translate(187.69 184.64) rotate(-46.32) scale(0.01520) translate(-193.5 0)"/>
+      <use href="#tss-g78" transform="translate(178.16 193.34) rotate(-38.41) scale(0.01520) translate(-432.5 0)"/>
+      <use href="#tss-g86" transform="translate(165.27 201.93) rotate(-28.92) scale(0.01520) translate(-364.0 0)"/>
+      <use href="#tss-g73" transform="translate(154.54 206.99) rotate(-21.65) scale(0.01520) translate(-193.5 0)"/>
+      <use href="#tss-g84" transform="translate(143.70 210.55) rotate(-14.67) scale(0.01520) translate(-333.5 0)"/>
+      <use href="#tss-g65" transform="translate(130.03 213.06) rotate(-6.15) scale(0.01520) translate(-358.5 0)"/>
+      <use href="#tss-g84" transform="translate(116.13 213.52) rotate(2.37) scale(0.01520) translate(-333.5 0)"/>
+      <use href="#tss-g73" transform="translate(104.78 212.35) rotate(9.36) scale(0.01520) translate(-193.5 0)"/>
+      <use href="#tss-g79" transform="translate(92.12 209.35) rotate(17.33) scale(0.01520) translate(-439.5 0)"/>
+      <use href="#tss-g78" transform="translate(76.75 203.01) rotate(27.52) scale(0.01520) translate(-432.5 0)"/>
+      <use href="#tss-g65" transform="translate(63.72 194.79) rotate(36.96) scale(0.01520) translate(-358.5 0)"/>
+      <use href="#tss-g76" transform="translate(53.53 185.90) rotate(45.25) scale(0.01520) translate(-308.5 0)"/>
+  </g>
+  <path d="M32.80 117.30L36.40 120.90L32.80 124.50L29.20 120.90Z" fill="#2A174D" opacity="0.8"/>
+  <path d="M32.80 116.40L36.40 120.00L32.80 123.60L29.20 120.00Z" fill="url(#tss-letter)"/>
+  <path d="M207.20 117.30L210.80 120.90L207.20 124.50L203.60 120.90Z" fill="#2A174D" opacity="0.8"/>
+  <path d="M207.20 116.40L210.80 120.00L207.20 123.60L203.60 120.00Z" fill="url(#tss-letter)"/>
+  <g transform="translate(121.2 121.6)" opacity="0.7"><path d="M0.00 -40.00Q8.00 -8.00 40.00 0.00Q8.00 8.00 0.00 40.00Q-8.00 8.00 -40.00 0.00Q-8.00 -8.00 0.00 -40.00Z" fill="#1A0E33"/></g>
+  <g transform="translate(120 120)"><path d="M0.00 0.00L0.00 -40.00Q8.00 -8.00 40.00 0.00Z" fill="#FFF3CC"/><path d="M0.00 0.00L40.00 0.00Q8.00 8.00 0.00 40.00Z" fill="#E8B949"/><path d="M0.00 0.00L0.00 40.00Q-8.00 8.00 -40.00 0.00Z" fill="#B8862E"/><path d="M0.00 0.00L-40.00 0.00Q-8.00 -8.00 0.00 -40.00Z" fill="#E8B949"/></g>
+  <g transform="translate(120 120)"><path d="M0.00 -40.00Q8.00 -8.00 40.00 0.00Q8.00 8.00 0.00 40.00Q-8.00 8.00 -40.00 0.00Q-8.00 -8.00 0.00 -40.00Z" fill="none" stroke="#8A6420" stroke-width="0.9" stroke-linejoin="round"/></g>
+  <g stroke="#8A6420" stroke-width="0.6" opacity="0.7"><path d="M120 80V160M80 120H160"/></g>
+  <path d="M120.00 115.80L124.20 120.00L120.00 124.20L115.80 120.00Z" fill="#FFFDF6" opacity="0.95"/>
+  <g transform="translate(150 92)"><path d="M0.00 -6.00Q1.50 -1.50 6.00 0.00Q1.50 1.50 0.00 6.00Q-1.50 1.50 -6.00 0.00Q-1.50 -1.50 0.00 -6.00Z" fill="#F6D98A" opacity="0.9"/></g>
+  <g transform="translate(92 146)"><path d="M0.00 -4.20Q1.05 -1.05 4.20 0.00Q1.05 1.05 0.00 4.20Q-1.05 1.05 -4.20 0.00Q-1.05 -1.05 0.00 -4.20Z" fill="#F6D98A" opacity="0.75"/></g>
+  <defs>
+    <path id="tss-g79" d="M442 -714Q562 -714 651 -670Q739 -625 788 -544Q836 -463 836 -350Q836 -238 788 -156Q739 -75 651 -30Q562 14 442 14Q322 14 234 -30Q145 -75 97 -156Q49 -237 49 -350Q49 -462 97 -544Q145 -625 234 -670Q322 -714 442 -714ZM442 -28Q513 -28 564 -67Q616 -107 643 -179Q671 -251 671 -350Q671 -449 643 -521Q616 -593 564 -633Q513 -672 442 -672Q372 -672 320 -633Q269 -593 241 -521Q213 -449 213 -350Q213 -251 241 -179Q269 -107 320 -67Q372 -28 442 -28Z"/>
+    <path id="tss-g70" d="M269 -700V0H119V-700ZM496 -366V-324H266V-366ZM545 -700V-657H266V-700ZM496 -326V-230H486V-239Q486 -275 462 -299Q438 -323 401 -324V-326ZM496 -460V-364H401V-366Q438 -367 462 -392Q486 -416 486 -452V-460ZM545 -660V-549H535V-559Q535 -604 509 -630Q482 -657 437 -657V-660ZM545 -718V-689L423 -700Q445 -700 469 -703Q494 -706 515 -710Q536 -714 545 -718ZM122 -73V0H42V-10Q42 -10 48 -10Q55 -10 55 -10Q81 -10 99 -28Q118 -47 119 -73ZM122 -627H119Q118 -653 99 -672Q81 -690 55 -690Q55 -690 48 -690Q42 -690 42 -690L42 -700H122ZM266 -73H269Q270 -47 288 -28Q307 -10 333 -10Q333 -10 339 -10Q345 -10 346 -10V0H266Z"/>
+    <path id="tss-g73" d="M269 -700V0H119V-700ZM122 -73V0H42V-10Q42 -10 48 -10Q55 -10 55 -10Q81 -10 99 -28Q118 -47 119 -73ZM122 -627H119Q118 -653 99 -672Q81 -690 55 -690Q55 -690 48 -690Q42 -690 42 -690V-700H122ZM266 -73H269Q270 -47 288 -28Q307 -10 333 -10Q333 -10 339 -10Q345 -10 346 -10V0H266ZM266 -627V-700H346V-690Q345 -690 339 -690Q333 -690 333 -690Q307 -690 288 -672Q270 -653 269 -627Z"/>
+    <path id="tss-g67" d="M722 -292 731 -120Q709 -83 672 -53Q635 -23 580 -4Q525 14 450 14Q328 13 237 -30Q145 -74 95 -155Q45 -236 45 -351Q45 -463 94 -545Q143 -626 235 -670Q326 -714 453 -714Q533 -714 597 -698Q660 -682 702 -659L704 -488H695Q668 -587 607 -629Q546 -672 464 -672Q384 -672 327 -633Q270 -594 239 -523Q208 -452 208 -353Q208 -254 238 -182Q267 -110 322 -70Q376 -30 450 -28Q527 -28 580 -53Q633 -78 666 -136Q698 -194 714 -292Z"/>
+    <path id="tss-g65" d="M354 -720 680 -6H501L293 -527ZM139 -73Q131 -53 136 -39Q141 -25 153 -18Q165 -10 177 -10H186V0H-28V-10Q-28 -10 -24 -10Q-19 -10 -19 -10Q4 -10 28 -24Q53 -39 69 -73ZM354 -720 358 -598 110 -3H37L296 -589Q299 -595 306 -611Q314 -628 322 -649Q331 -670 338 -690Q345 -709 345 -720ZM459 -238V-196H165V-238ZM474 -73H649Q666 -39 690 -24Q714 -10 737 -10Q737 -10 741 -10Q745 -10 745 -10V0H427V-10H436Q456 -10 471 -26Q486 -43 474 -73Z"/>
+    <path id="tss-g76" d="M269 -700V0H119V-700ZM533 -43 557 0H266V-43ZM606 -204 560 0H364L400 -43Q450 -43 488 -63Q526 -82 553 -119Q580 -155 596 -204ZM122 -73V0H42V-10Q42 -10 48 -10Q55 -10 55 -10Q81 -10 99 -28Q118 -47 119 -73ZM122 -627H119Q118 -653 99 -672Q81 -690 55 -690Q55 -690 48 -690Q42 -690 42 -690V-700H122ZM266 -627V-700H346V-690Q345 -690 339 -690Q333 -690 333 -690Q307 -690 288 -672Q270 -653 269 -627Z"/>
+    <path id="tss-g32" d=""/>
+    <path id="tss-g83" d="M277 -714Q297 -714 326 -712Q356 -710 387 -706Q419 -703 442 -700Q466 -696 475 -692L463 -557H453Q453 -609 414 -640Q376 -672 312 -672Q254 -672 218 -644Q183 -616 181 -576Q180 -546 200 -524Q220 -502 251 -483L442 -359Q488 -333 511 -291Q535 -249 532 -193Q527 -95 457 -41Q387 14 267 14Q223 14 181 7Q140 -1 108 -15Q76 -28 57 -47Q49 -69 50 -100Q51 -131 60 -163Q68 -195 81 -216H90Q86 -165 108 -121Q131 -78 175 -53Q218 -27 278 -28Q344 -29 380 -61Q416 -94 416 -140Q416 -171 398 -196Q379 -221 337 -244L162 -360Q109 -390 85 -437Q61 -484 67 -539Q71 -591 97 -630Q123 -670 168 -692Q214 -714 277 -714ZM476 -704 474 -683H356V-704Z"/>
+    <path id="tss-g66" d="M158 -700H331Q404 -700 462 -683Q519 -665 552 -628Q585 -590 585 -529Q585 -483 567 -451Q550 -420 522 -402Q494 -385 463 -381Q513 -377 553 -353Q594 -329 617 -289Q640 -249 640 -195Q640 -131 605 -88Q570 -44 506 -22Q443 0 359 0H260Q260 0 260 -11Q261 -23 261 -34Q261 -45 261 -45H315Q360 -45 394 -62Q429 -79 448 -115Q468 -151 468 -207Q468 -251 455 -282Q441 -313 419 -333Q396 -352 366 -361Q336 -370 303 -370V-379Q326 -379 348 -386Q370 -394 387 -410Q405 -426 415 -452Q425 -479 425 -516Q425 -567 409 -598Q393 -629 365 -643Q336 -657 297 -657H168Q168 -658 166 -668Q163 -679 161 -689Q158 -700 158 -700ZM269 -700V0H119V-700ZM122 -73V0H42L42 -10Q44 -10 49 -10Q54 -10 55 -10Q81 -10 99 -28Q118 -47 119 -73ZM122 -627H119Q118 -653 99 -672Q81 -690 55 -690Q54 -690 49 -690Q44 -690 42 -690L42 -700H122Z"/>
+    <path id="tss-g84" d="M409 -697V0H259V-697ZM654 -701V-659H14V-701ZM654 -662V-544L644 -545V-556Q644 -603 616 -630Q589 -658 542 -659V-662ZM654 -719V-690L532 -701Q554 -701 578 -704Q603 -707 624 -711Q645 -715 654 -719ZM262 -73V0H182V-10Q182 -10 188 -10Q195 -10 195 -10Q221 -10 239 -28Q258 -47 259 -73ZM406 -73H409Q410 -47 428 -28Q447 -10 473 -10Q473 -10 479 -10Q486 -10 486 -10V0H406ZM125 -662V-659Q79 -658 51 -630Q24 -603 24 -556V-545L14 -544V-662ZM14 -719Q24 -715 44 -711Q65 -707 90 -704Q115 -701 136 -701L14 -690Z"/>
+    <path id="tss-g78" d="M108 -715 746 -107 758 14 120 -593ZM113 -71V0H30V-10Q30 -10 39 -10Q48 -10 49 -10Q74 -10 92 -28Q110 -46 110 -71ZM253 -71Q253 -46 271 -28Q289 -10 314 -10Q315 -10 324 -10Q333 -10 333 -10V0H250V-71ZM108 -715 252 -562 253 0H110V-590Q110 -646 104 -680Q98 -715 98 -715ZM755 -700V-114Q755 -77 758 -47Q761 -18 764 -2Q767 14 767 14H758L613 -148V-700ZM835 -700V-690Q835 -690 826 -690Q817 -690 817 -690Q792 -690 774 -672Q756 -655 755 -629H752V-700ZM532 -700H615V-629H613Q612 -655 595 -672Q577 -690 551 -690Q551 -690 542 -690Q533 -690 532 -690Z"/>
+    <path id="tss-g86" d="M368 20 37 -694H216L429 -173ZM368 20 365 -102 619 -697H691L426 -111Q424 -105 416 -89Q409 -72 400 -51Q391 -30 385 -10Q378 9 377 20ZM589 -627Q602 -657 586 -674Q570 -690 551 -690H542V-700H756V-690Q756 -690 752 -690Q747 -690 747 -690Q725 -690 700 -676Q676 -661 660 -627ZM244 -627 68 -627Q52 -661 27 -676Q3 -690 -20 -690Q-20 -690 -24 -690Q-28 -690 -28 -690V-700H290V-690H281Q262 -690 248 -674Q233 -657 244 -627Z"/>
+  </defs>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 28" width="480" height="28" role="img" aria-label="Gold spark divider">
+  <title>Gold spark divider</title>
+  <defs>
+    <linearGradient id="sd-line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#B8862E" stop-opacity="0"/>
+      <stop offset="0.12" stop-color="#B8862E" stop-opacity="0.9"/>
+      <stop offset="0.35" stop-color="#E8B949"/>
+      <stop offset="0.5" stop-color="#F6D98A"/>
+      <stop offset="0.65" stop-color="#E8B949"/>
+      <stop offset="0.88" stop-color="#B8862E" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#B8862E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sd-spark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6D98A"/>
+      <stop offset="0.5" stop-color="#E8B949"/>
+      <stop offset="1" stop-color="#B8862E"/>
+    </linearGradient>
+  </defs>
+  <path d="M4 14Q105.0 12.5 206 14Q105.0 15.5 4 14Z" fill="url(#sd-line)"/>
+  <path d="M274 14Q375.0 12.5 476 14Q375.0 15.5 274 14Z" fill="url(#sd-line)"/>
+  <path d="M214.00 10.00L217.20 14.00L214.00 18.00L210.80 14.00Z" fill="url(#sd-spark)"/>
+  <path d="M266.00 10.00L269.20 14.00L266.00 18.00L262.80 14.00Z" fill="url(#sd-spark)"/>
+  <path d="M224.00 11.80L225.80 14.00L224.00 16.20L222.20 14.00Z" fill="#E8B949" opacity="0.85"/>
+  <path d="M256.00 11.80L257.80 14.00L256.00 16.20L254.20 14.00Z" fill="#E8B949" opacity="0.85"/>
+  <g transform="translate(240.6 14.6)" opacity="0.6"><path d="M0.00 -12.50Q2.52 -3.00 10.50 0.00Q2.52 3.00 0.00 12.50Q-2.52 3.00 -10.50 0.00Q-2.52 -3.00 0.00 -12.50Z" fill="#8A6420"/></g>
+  <path d="M240.00 14.00L240.00 1.50Q242.52 11.00 250.50 14.00Z" fill="#F6D98A"/><path d="M240.00 14.00L250.50 14.00Q242.52 17.00 240.00 26.50Z" fill="#E8B949"/><path d="M240.00 14.00L240.00 26.50Q237.48 17.00 229.50 14.00Z" fill="#B8862E"/><path d="M240.00 14.00L229.50 14.00Q237.48 11.00 240.00 1.50Z" fill="#E8B949"/>
+  <path d="M240.00 1.50Q242.52 11.00 250.50 14.00Q242.52 17.00 240.00 26.50Q237.48 17.00 229.50 14.00Q237.48 11.00 240.00 1.50Z" fill="none" stroke="#8A6420" stroke-width="0.6" stroke-linejoin="round"/>
+  <path d="M240.00 12.20L241.80 14.00L240.00 15.80L238.20 14.00Z" fill="#FFF6DC"/>
+</svg>

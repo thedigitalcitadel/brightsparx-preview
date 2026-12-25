@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#08142B">
+<title>BrightSparX — The Innovation Invitational · Preview</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./styles.css">
+<script>if (/^https?:$/.test(location.protocol)) document.documentElement.classList.add("bsx-web");</script>
+</head>
+<body>
+<div id="app"></div>
+
+<!-- Preview access gate -->
+<div id="previewGate" class="preview-gate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+  <form id="gateForm" class="gate-card" autocomplete="off" novalidate>
+    <img class="gate-logo" src="./assets/logo-brightsparx-full-official.png" alt="BrightSparX — The Innovation Invitational" width="1330" height="320">
+    <h1 id="gateTitle" class="gate-title">Private Preview</h1>
+    <label class="gate-label" for="gatePw">Password</label>
+    <input id="gatePw" class="gate-input" type="password" name="preview-password" autocomplete="off" autocapitalize="off" spellcheck="false" required>
+    <p id="gateErr" class="gate-err" role="alert" hidden>That password didn't work. Try again.</p>
+    <button type="submit" class="btn-gold gate-btn" id="gateEnter">Enter Preview</button>
+  </form>
+</div>
+
+<!-- Review bar (Feedback Mode) -->
+<div id="reviewBar" class="review-bar" hidden data-fb-ui>
+  <div class="rb-left"><span class="rb-dot"></span><span class="rb-text-desktop"><strong>Feedback ON</strong> — click anywhere to pin</span><span class="rb-text-mobile"><strong>Feedback ON</strong> — tap to pin</span></div>
+  <div class="rb-right"><span id="rbCount" class="rb-count">0 Notes</span><button type="button" id="exitFb" class="btn-outline-light">Exit</button></div>
+</div>
+
+<!-- Pins layer -->
+<div id="pinsLayer" class="pins-layer" aria-hidden="true"></div>
+
+<!-- Submit a Pitch modal -->
+<div id="submitModal" class="modal-backdrop" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle" data-fb-id="submit-modal" data-fb-label="Submit a Pitch Modal">
+    <button type="button" class="modal-x" id="submitClose" aria-label="Close">&times;</button>
+    <h2 id="submitTitle">Submit a Pitch</h2>
+    <p class="modal-help">Paste your YouTube link.</p>
+    <form id="submitForm" novalidate autocomplete="off">
+      <label class="fld"><span>YouTube Link <em>*</em></span>
+        <input type="url" id="fUrl" name="url" placeholder="https://youtu.be/…" inputmode="url" required aria-describedby="urlErr">
+      </label>
+      <div id="urlErr" class="fld-err" role="alert" hidden></div>
+      <div id="ytPreview" class="yt-preview" hidden data-fb-id="submit-preview" data-fb-label="YouTube Thumbnail Preview">
+        <img id="ytPreviewImg" alt="YouTube thumbnail preview" width="320" height="180">
+        <span class="yt-preview-tag">Preview</span>
+      </div>
+      <label class="fld"><span>Title <em>*</em></span>
+        <input type="text" id="fTitle" name="title" maxlength="60" placeholder="Solar Backpack Charger" required>
+        <small class="fld-hint"><span id="titleCount">0</span>/60</small>
+      </label>
+      <div id="titleErr" class="fld-err" role="alert" hidden></div>
+      <label class="fld"><span>School <em>*</em></span>
+        <input type="text" id="fSchool" name="school" maxlength="80" placeholder="Maple Ridge Middle School" required>
+      </label>
+      <div id="schoolErr" class="fld-err" role="alert" hidden></div>
+      <div class="fld-row">
+        <label class="fld"><span>Province</span>
+          <select id="fProv" name="prov">
+            <option value="ON">ON — Ontario</option><option value="QC">QC — Quebec</option><option value="BC">BC — British Columbia</option>
+            <option value="AB">AB — Alberta</option><option value="SK">SK — Saskatchewan</option><option value="MB">MB — Manitoba</option>
+            <option value="NS">NS — Nova Scotia</option><option value="NB">NB — New Brunswick</option><option value="PE">PE — Prince Edward Island</option>
+            <option value="NL">NL — Newfoundland and Labrador</option><option value="YT">YT — Yukon</option><option value="NT">NT — Northwest Territories</option>
+            <option value="NU">NU — Nunavut</option>
+          </select>
+        </label>
+        <label class="fld"><span>Grade</span>
+          <select id="fGrade" name="grade"><option>Grade 6</option><option selected>Grade 7</option><option>Grade 8</option></select>
+        </label>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-text" id="submitCancel">Cancel</button>
+        <button type="submit" class="btn-gold" id="submitAdd">Add Pitch</button>
+      </div>
+    </form>
+    <p class="modal-foot">Demo only · saved in this browser.</p>
+  </div>
+</div>
+
+<!-- Feedback drawer -->
+<aside id="fbDrawer" class="fb-drawer" hidden aria-label="Feedback" data-fb-ui>
+  <div class="sheet-handle" aria-hidden="true"></div>
+  <div class="fd-head"><h2>Feedback</h2><button type="button" class="modal-x" id="fbClose" aria-label="Close feedback drawer">&times;</button></div>
+  <div class="fd-body">
+    <div id="fdEditor">
+      <div class="fd-label">Who?</div>
+      <div class="reviewer-pills" id="reviewerPills" role="radiogroup" aria-label="Reviewer">
+        <button type="button" role="radio" data-rev="Charles">Charles</button>
+        <button type="button" role="radio" data-rev="Sean">Sean</button>
+        <button type="button" role="radio" data-rev="Kris">Kris</button>
+        <button type="button" role="radio" data-rev="Other">Other</button>
+      </div>
+      <input type="text" id="revOtherName" class="rev-other" maxlength="40" placeholder="Your name" hidden>
+      <div id="pinnedTo" class="pinned-to"><span class="pin-mini">+</span><span id="pinnedToText">Click anywhere to drop a pin</span></div>
+      <label class="fd-label" for="fbText">Your note</label>
+      <textarea id="fbText" maxlength="10000" placeholder="Write your feedback here…"></textarea>
+      <div class="fd-actions">
+        <button type="button" class="btn-text" id="fbCancelNote">Cancel</button>
+        <button type="button" class="btn-gold" id="fbSave">Save Note</button>
+      </div>
+      <div id="fbMsg" class="fld-err" role="status" hidden></div>
+    </div>
+    <div class="fd-all-head"><h3 id="allNotesHead">All Notes (0)</h3>
+      <div class="export-links"><button type="button" id="exportJson" class="link-quiet">Export notes (.json)</button><button type="button" id="exportCsv" class="link-quiet">Export (.csv)</button></div>
+    </div>
+    <ol id="notesList" class="notes-list"></ol>
+    <p id="notesEmpty" class="notes-empty">No notes yet. Click anywhere to pin.</p>
+  </div>
+</aside>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+<noscript>This preview needs JavaScript enabled.</noscript>
+<script src="./app.js"></script>
+</body>
+</html>
