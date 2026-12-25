@@ -565,13 +565,15 @@
   }
 
   /* ----- Artlist Music snips for picks + ballot drop (Audio elements, no fetch, file:// safe) ----- */
+  var SFX_VER = "?v=piano-20261225"; // cache-bust: solo-piano "You Are My Answer" hits
   var SFX_SRC = {
-    "pick-1": "assets/sfx/pick-1.mp3",
-    "pick-2": "assets/sfx/pick-2.mp3",
-    "pick-3": "assets/sfx/pick-3.mp3",
-    "ballot-drop": "assets/sfx/ballot-drop.mp3"
+    "pick-1": "assets/sfx/pick-1.mp3" + SFX_VER,
+    "pick-2": "assets/sfx/pick-2.mp3" + SFX_VER,
+    "pick-3": "assets/sfx/pick-3.mp3" + SFX_VER,
+    "ballot-drop": "assets/sfx/ballot-drop.mp3" + SFX_VER
   };
   var sfxBank = {};
+  var sfxPlaying = [];
   function preloadSfx() {
     Object.keys(SFX_SRC).forEach(function (name) {
       try {
@@ -591,6 +593,12 @@
       if (!base || base._bsxFailed || typeof Audio === "undefined") { fallback(); return; }
       var node = base.cloneNode(true);
       node.volume = 0.92;
+      // Keep every playing hit referenced until it ends, so rapid pick 1 -> 2 -> 3 -> ballot
+      // never lets an earlier sustained piano note get cut off before its natural fade-out.
+      sfxPlaying.push(node);
+      var release = function () { var i = sfxPlaying.indexOf(node); if (i >= 0) sfxPlaying.splice(i, 1); };
+      node.addEventListener("ended", release);
+      node.addEventListener("error", release);
       var pr = node.play();
       if (pr && typeof pr.then === "function") {
         pr.then(function () {}, function () { fallback(); });
