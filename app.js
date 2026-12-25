@@ -845,8 +845,8 @@
   function classCodeHelp(where) {
     var pid = "codeHelp-" + where;
     var items = [
-      ["Teachers:", "JA Canada emails your class's 1-use code before April 10 when your class registers."],
-      ["Students:", "Ask your teacher — each class votes together as one team, no voting for your own school."],
+      ["Voting concept preview:", "If JA Canada adopts classroom ballots, each registered class gets a 1-use code so every school has an equal voice."],
+      ["Students:", "Your class votes together as one team — no voting for your own school."],
       ["Testers:", "Tap Try a demo code."]
     ];
     var ul = el("ul", { class: "code-help-list" });
@@ -879,13 +879,13 @@
     popover.appendChild(stage);
     if (state.ballotSubmitted) { stage.appendChild(renderReceipt()); decorateBallotStage(stage); return; }
 
-    var ticket = el("div", { class: "ticket", id: "ballotTicket", role: "dialog", "aria-modal": "true", "aria-label": "Official Classroom Ballot", "data-fb-id": "ballot-ticket", "data-fb-label": "Classroom Ballot Ticket" });
+    var ticket = el("div", { class: "ticket", id: "ballotTicket", role: "dialog", "aria-modal": "true", "aria-label": "Classroom Ballot — voting concept", "data-fb-id": "ballot-ticket", "data-fb-label": "Classroom Ballot Ticket" });
     ticket.appendChild(el("button", { type: "button", class: "ticket-x", "aria-label": "Close ballot", text: "×", onclick: closePopover }));
     var head = el("div", { class: "ticket-head" }, [
       sparkles("head-sparkles"),
-      el("div", { class: "ticket-kicker", text: "★ OFFICIAL CLASSROOM BALLOT ★" }),
+      el("div", { class: "ticket-kicker", text: "★ VOTING CONCEPT BALLOT ★" }),
       el("h2", { class: "ticket-title", text: "My Top 3 Picks" }),
-      el("div", { class: "ticket-sub", text: "Pitches from other schools only" })
+      el("div", { class: "ticket-sub", text: "For review · other schools only" })
     ]);
     ticket.appendChild(head);
 
@@ -938,7 +938,7 @@
   function renderReceipt() {
     var card = el("div", { class: "ticket receipt" + (ballotJustCast ? " just-cast" : ""), id: "ballotReceipt", role: "dialog", "aria-modal": "true", "aria-label": "Ballot cast", "data-fb-id": "ballot-receipt", "data-fb-label": "Ballot Cast Receipt" });
     card.appendChild(el("button", { type: "button", class: "ticket-x", "aria-label": "Close", text: "×", onclick: closePopover }));
-    card.appendChild(el("div", { class: "ticket-head" }, [sparkles("head-sparkles"), el("div", { class: "ticket-kicker", text: "★ OFFICIAL CLASSROOM BALLOT ★" })]));
+    card.appendChild(el("div", { class: "ticket-head" }, [sparkles("head-sparkles"), el("div", { class: "ticket-kicker", text: "★ VOTING CONCEPT BALLOT ★" })]));
     var body = el("div", { class: "receipt-body" });
     body.appendChild(sparkles("burst"));
     body.appendChild(el("div", { class: "stamp", id: "ballotStamp" }, [el("span", { text: "BALLOT" }), el("span", { text: "CAST! ✓" })]));
@@ -1018,7 +1018,7 @@
       el("ul", { class: "rc-list" }, [
         el("li", {}, [el("b", { text: "Grades 6–8" }), " classrooms across Canada"]),
         el("li", {}, ["Teams of ", el("b", { text: "2 students" })]),
-        el("li", {}, ["A ", el("b", { text: "short pitch video" })])
+        el("li", {}, ["A ", el("b", { text: "pitch video" }), " (up to 3 min), uploaded to JA Canada"])
       ])
     ]));
 
@@ -1026,7 +1026,7 @@
     var steps = [
       ["▶", "Watch", "the pitch videos"],
       ["★", "Pick your top 3", "from other schools"],
-      ["🔑", "Enter your code", "from your teacher · 1 use"],
+      ["🔑", "Enter your code", "1-use classroom code"],
       ["▼", "Drop your ballot!", "1 ballot per classroom"]
     ];
     var ol = el("ol", { class: "vote-steps" });
@@ -1034,7 +1034,7 @@
       ol.appendChild(el("li", {}, [el("span", { class: "vs-ico", "aria-hidden": "true", text: st[0] }), el("div", {}, [el("b", { text: st[1] }), el("span", { text: st[2] })])]));
     });
     cards.appendChild(el("article", { class: "rcard rcard-vote", "data-fb-id": "rules-vote", "data-fb-label": "Rules — How to Vote" }, [
-      el("div", { class: "rc-head" }, [el("span", { class: "rc-num", text: "2" }), el("h2", { text: "How to Vote" })]),
+      el("div", { class: "rc-head" }, [el("span", { class: "rc-num", text: "2" }), el("h2", { text: "Voting Concept" })]),
       ol,
       el("div", { class: "pts", "aria-label": "Points: 1st place 3 points, 2nd place 2 points, 3rd place 1 point" }, [
         el("span", { class: "pt p1" }, [el("b", { text: "1st" }), "3 pts"]),
@@ -1048,10 +1048,10 @@
     cards.appendChild(el("article", { class: "rcard", "data-fb-id": "rules-finalists", "data-fb-label": "Rules — How the 5 Finalists Win" }, [
       el("div", { class: "rc-head" }, [el("span", { class: "rc-num", text: "3" }), el("h2", { text: "How the 5 Finalists Win" })]),
       el("div", { class: "finalists" }, [
-        el("div", { class: "fin" }, [el("span", { class: "fin-n", text: "4" }), el("div", {}, [el("b", { text: "Celebrity judges" }), el("span", { text: "pick 4 finalists" })])]),
-        el("div", { class: "fin" }, [el("span", { class: "fin-n", text: "1" }), el("div", {}, [el("b", { text: "Public vote" }), el("span", { text: "YouTube likes + class ballots" }), el("span", { text: "then the Host's Pick" })])])
+        el("div", { class: "fin" }, [el("span", { class: "fin-n", text: "4" }), el("div", {}, [el("b", { text: "JA Canada Young Innovators panel" }), el("span", { text: "picks 4 finalists" })])]),
+        el("div", { class: "fin" }, [el("span", { class: "fin-n", text: "1" }), el("div", {}, [el("b", { text: "People's Choice wildcard" }), el("span", { text: "5th finalist" }), el("span", { text: "YouTube views, likes, comments & shares" })])])
       ]),
-      el("p", { class: "fair", text: "★ Fair for schools of every size" })
+      el("p", { class: "fair", text: "★ Top-3 Classroom Ballot in this preview = voting concept for review" })
     ]));
 
     // 4. Dates & prize
@@ -1060,9 +1060,9 @@
       el("ul", { class: "dates" }, [
         el("li", {}, [el("b", { text: "Apr 10–30" }), el("span", { text: "Semifinals" })]),
         el("li", {}, [el("b", { text: "May 1" }), el("span", { text: "Top 5 announced" })]),
-        el("li", {}, [el("b", { text: "Early June" }), el("span", { text: "Grand Finale" })])
+        el("li", {}, [el("b", { text: "First week of June" }), el("span", { text: "Grand Finale" })])
       ]),
-      el("div", { class: "prize" }, [el("span", { class: "prize-star", "aria-hidden": "true", text: "★" }), el("b", { text: "$40,000" }), el("span", { text: "scholarship" })])
+      el("div", { class: "prize" }, [el("span", { class: "prize-star", "aria-hidden": "true", text: "★" }), el("b", { text: "Grand prize tuition scholarship (amount TBD)" })])
     ]));
 
     var cta = el("button", { type: "button", class: "btn-gold rules-cta", id: "rulesCta", "data-fb-id": "rules-cta", "data-fb-label": "Button — Got It, Let's Vote", onclick: function () {
