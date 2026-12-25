@@ -565,11 +565,12 @@
   }
 
   /* ----- Artlist Music snips for picks + ballot drop (Audio elements, no fetch, file:// safe) ----- */
-  var SFX_VER = "?v=piano-20261225"; // cache-bust: solo-piano "You Are My Answer" hits
+  var SFX_VER = "?v=piano5-20261225"; // cache-bust: solo-piano "You Are My Answer" hits (5 cues)
   var SFX_SRC = {
     "pick-1": "assets/sfx/pick-1.mp3" + SFX_VER,
     "pick-2": "assets/sfx/pick-2.mp3" + SFX_VER,
     "pick-3": "assets/sfx/pick-3.mp3" + SFX_VER,
+    "ballot-open": "assets/sfx/ballot-open.mp3" + SFX_VER,
     "ballot-drop": "assets/sfx/ballot-drop.mp3" + SFX_VER
   };
   var sfxBank = {};
@@ -751,6 +752,8 @@
     document.body.classList.add("ballot-open");
     renderBallotBar();
     renderBallot();
+    // Final ballot appears with all 3 picks ready (auto-open after pick 3, or reopened): 4th piano cue.
+    if (state.ballot.length === 3 && !state.ballotSubmitted) playSfx("ballot-open", 0);
   }
   function positionPopover() { /* v4 ballot is a centred modal; nothing to position */ }
   function rerenderBallot() { if (popover) renderBallot(); }
